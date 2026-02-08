@@ -1,0 +1,14 @@
+|light_board_tester
+SW[0] => light:UUT.x1
+SW[1] => light:UUT.x2
+LEDR[0] << light:UUT.f
+
+
+|light_board_tester|light:UUT
+x1 => f.IN0
+x1 => f.IN0
+x2 => f.IN1
+x2 => f.IN1
+f <= f.DB_MAX_OUTPUT_PORT_TYPE
+
+
