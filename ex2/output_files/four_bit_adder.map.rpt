@@ -1,5 +1,5 @@
 Analysis & Synthesis report for four_bit_adder
-Mon Feb  9 00:22:00 2026
+Mon Feb  9 13:59:10 2026
 Quartus Prime Version 21.1.0 Build 842 10/21/2021 SJ Lite Edition
 
 
@@ -37,7 +37,7 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                     ;
 +------------------------------------+---------------------------------------------+
-; Analysis & Synthesis Status        ; Failed - Mon Feb  9 00:22:00 2026           ;
+; Analysis & Synthesis Status        ; Failed - Mon Feb  9 13:59:10 2026           ;
 ; Quartus Prime Version              ; 21.1.0 Build 842 10/21/2021 SJ Lite Edition ;
 ; Revision Name                      ; four_bit_adder                              ;
 ; Top-level Entity Name              ; FBA_TEST                                    ;
@@ -147,8 +147,8 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------+-------------+
 ; Processors                 ; Number      ;
 +----------------------------+-------------+
-; Number detected on machine ; 12          ;
-; Maximum allowed            ; 12          ;
+; Number detected on machine ; 8           ;
+; Maximum allowed            ; 4           ;
 ;                            ;             ;
 ; Average used               ; 1.00        ;
 ; Maximum used               ; 1           ;
@@ -164,10 +164,10 @@ https://fpgasoftware.intel.com/eula.
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 21.1.0 Build 842 10/21/2021 SJ Lite Edition
-    Info: Processing started: Mon Feb  9 00:21:56 2026
+    Info: Processing started: Mon Feb  9 13:58:51 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off four_bit_adder -c four_bit_adder
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
-Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info (20030): Parallel compilation is enabled and will use 4 of the 4 processors detected
 Info (12021): Found 2 design units, including 1 entities, in source file xor_2.vhd
     Info (12022): Found design unit 1: XOR_2-dataflow File: C:/VLSI/VLSI_F26/ex2/XOR_2.vhd Line: 9
     Info (12023): Found entity 1: XOR_2 File: C:/VLSI/VLSI_F26/ex2/XOR_2.vhd Line: 4
@@ -186,8 +186,8 @@ Info (12021): Found 2 design units, including 1 entities, in source file and_2.v
 Error (10349): VHDL Association List error at four_bit_adder.vhd(33): formal "Cin" does not exist File: C:/VLSI/VLSI_F26/ex2/four_bit_adder.vhd Line: 33
 Error: Quartus Prime Analysis & Synthesis was unsuccessful. 1 error, 1 warning
     Error: Peak virtual memory: 4811 megabytes
-    Error: Processing ended: Mon Feb  9 00:22:01 2026
-    Error: Elapsed time: 00:00:05
-    Error: Total CPU time (on all processors): 00:00:10
+    Error: Processing ended: Mon Feb  9 13:59:11 2026
+    Error: Elapsed time: 00:00:20
+    Error: Total CPU time (on all processors): 00:00:26
 
 

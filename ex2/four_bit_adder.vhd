@@ -30,7 +30,7 @@ begin
       port map(
         A => A(i),
         B => B(i),
-        Cin => C(i),
+        Cin => Cin(i),
         Sum => Sum(i),
         Cout => C(i+1)
       );
